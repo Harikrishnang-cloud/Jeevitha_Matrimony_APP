@@ -66,7 +66,7 @@ export default function Navbar() {
             className="inline-flex shrink-0 items-center rounded-md py-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-plum"
           >
             <Image
-              src="/images/jeevitha-logo.jpg"
+              src="/Navbar/jeevitha-logo.jpg"
               alt="Jeevitha Matrimony"
               width={1024}
               height={344}
